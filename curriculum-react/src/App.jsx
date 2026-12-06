@@ -2,7 +2,7 @@ import { useState } from 'react';
 import './App.css';
 
 // Actualiza aquí tus enlaces reales una sola vez
-const LINKEDIN_URL = 'www.linkedin.com/in/leonardo-daniel-martinez-gomez/';
+const LINKEDIN_URL = 'https://www.linkedin.com/in/leonardo-daniel-martinez-gomez/';
 const GITHUB_URL = 'https://github.com/LeoMartinez12';
 
 const TABS = [
